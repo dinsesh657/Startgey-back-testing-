@@ -1,0 +1,6 @@
+{
+  "name": "DQR Strategy",
+  "description": "DQR All-Strategy Backtesting Intelligence: quantitative strategy library, market regime discovery, multi-timeframe/asset/session backtesting, optimization, and AI strategy analyst.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
